@@ -1,0 +1,7 @@
+.venv
+*.egg-info/
+dist/
+__pycache__/
+.env
+
+translation_data.json

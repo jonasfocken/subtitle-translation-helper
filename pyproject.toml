@@ -1,0 +1,10 @@
+[project]
+name = "subtitle-translation-helper"
+version = "0.9.0"
+description = "Subtitle translation helper GUI"
+dependencies = [
+    "PySide6"
+]
+
+[project.gui-scripts]
+subtitle-translation-helper = "subtitle_translation_helper.app:main"
